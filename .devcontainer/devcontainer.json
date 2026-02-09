@@ -1,0 +1,14 @@
+{
+  "name": "Rust Dev Container",
+  "image": "rust:latest",
+  
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "rust-lang.rust-analyzer"
+      ]
+    }
+  },
+  
+  "postCreateCommand": "echo 'Container ready!'"
+}
